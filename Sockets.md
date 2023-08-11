@@ -3,7 +3,7 @@ There are 3 tiers of socket:
 2. iron (+meteoric)
 3. steel
 
-In 1. can be encrusted only small cut gems, in 2. medium/small and in 3. all of them
+In 1. tier can be encrusted only small cut gems, in 2. medium/small and in 3. all of them
 
 <details> 
 <summary>socket</summary>
