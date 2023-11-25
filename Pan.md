@@ -21,4 +21,7 @@ Ore (chunks) which can be used:
 
 <img src="https://github.com/kenigvovan/CANJewelry/assets/37613808/0c49729e-fcf4-4d3b-b62b-e0517aa4db2a.png"  width="600" height="300">
 <img src="https://github.com/kenigvovan/CANJewelry/assets/37613808/69cf2170-ae43-4d6f-9bda-f87ed3830190png"  width="600" height="300">
+
+<img src="https://github.com/kenigvovan/CANJewelry/assets/37613808/ce4c1fb6-aefe-4643-b045-9ba5621b5fb7.png"  width="600" height="300">
+
 </details>
